@@ -1,0 +1,20 @@
+@keyframes stockShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.stock-shake {
+  animation: stockShake 0.2s ease-in-out 0s 2;
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+@keyframes pulseOpacity {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-slow {
+  animation: pulseOpacity 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

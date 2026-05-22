@@ -1,0 +1,183 @@
+/* Styles pour le composant FactureInfo */
+.facture-info {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.facture-info.compact {
+  padding: 6px 8px;
+  margin: 4px 0;
+  background: transparent;
+  border: none;
+}
+
+.facture-info.error {
+  background: #fff5f5;
+  border-color: #fed7d7;
+  color: #c53030;
+}
+
+.facture-info.no-facture {
+  background: #f7fafc;
+  border-color: #e2e8f0;
+  color: #718096;
+  font-style: italic;
+}
+
+.facture-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.facture-header h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.facture-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statut-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.statut-badge.blue {
+  background: #ebf8ff;
+  color: #2b6cb0;
+  border: 1px solid #bee3f8;
+}
+
+.statut-badge.orange {
+  background: #fffaf0;
+  color: #c05621;
+  border: 1px solid #fbd38d;
+}
+
+.statut-badge.green {
+  background: #f0fff4;
+  color: #276749;
+  border: 1px solid #9ae6b4;
+}
+
+.statut-badge.red {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+}
+
+.statut-badge.gray {
+  background: #f7fafc;
+  color: #4a5568;
+  border: 1px solid #e2e8f0;
+}
+
+.facture-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.detail-row .label {
+  color: #718096;
+  font-weight: 500;
+}
+
+.detail-row .value {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.detail-row .montant-total {
+  color: #38a169;
+  font-size: 14px;
+}
+
+.facture-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.btn-pdf {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-pdf:hover {
+  background: #3182ce;
+}
+
+.btn-pdf:active {
+  background: #2c5282;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #718096;
+  font-style: italic;
+}
+
+/* Styles pour version compacte */
+.facture-info.compact .facture-badge {
+  font-size: 11px;
+}
+
+.facture-info.compact .montant {
+  font-weight: 600;
+  color: #38a169;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .facture-info {
+    padding: 8px;
+  }
+  
+  .facture-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  
+  .facture-actions {
+    justify-content: center;
+  }
+}

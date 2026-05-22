@@ -1,0 +1,5 @@
+3636:                                                 return (
+3637:                                                             <span className="font-black text-blue-600 text-lg">{(ligne.prix_unitaire || 0).toFixed(2)} DT</span>
+3638:                                                         </div>
+3639:                                                     </div>
+3640:                                                 );

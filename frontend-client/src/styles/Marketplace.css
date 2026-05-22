@@ -1,0 +1,99 @@
+/* Marketplace Global Styles & Tokens */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --mk-primary: #2563eb; /* Vibrant Electric Blue */
+  --mk-secondary: #1e40af; /* Deep Indigo */
+  --mk-accent: #fbbf24; /* Bright Sunny Gold */
+  --mk-accent-hover: #f59e0b;
+  --mk-text: #1e293b; /* Deep Slate Text */
+  --mk-text-light: #64748b;
+  --mk-white: #ffffff;
+  --mk-bg: #f8fafc;
+  --mk-glass: rgba(255, 255, 255, 0.85);
+  --mk-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.1), 0 4px 6px -2px rgba(37, 99, 235, 0.05);
+  --mk-transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  
+  /* Breakpoints */
+  --bp-mobile: 480px;
+  --bp-tablet: 768px;
+  --bp-desktop: 1024px;
+}
+
+/* Global Mobile Optimizations */
+@media (max-width: 480px) {
+  html { font-size: 14px; }
+  .mobile-hide { display: none !important; }
+  .mobile-safe-padding { padding-left: 16px !important; padding-right: 16px !important; }
+}
+
+
+
+.marketplace-body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--mk-bg);
+  color: var(--mk-text);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1, h2, h3, .brand-font {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Utils */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.glass-effect {
+  background: var(--mk-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.premium-button {
+  background-color: var(--mk-accent);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--mk-transition);
+  box-shadow: var(--mk-shadow);
+}
+
+.premium-button:hover {
+  background-color: var(--mk-accent-hover);
+  transform: translateY(-1px);
+}
+
+.badge {
+  background: #e67a00;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* Skeleton Loading Styles */
+.skeleton-pulse {
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeleton-item {
+  background-color: #e2e8f0;
+  border-radius: 0.5rem;
+}
